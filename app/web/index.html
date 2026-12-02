@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course Creator (A2UI)</title>
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header>
+    <h1>Course Creator</h1>
+    <p class="sub">A researcher, a judge and a content builder over A2A. The page is A2UI 1.0.</p>
+  </header>
+  <form id="create-form">
+    <input id="topic" type="text" autocomplete="off" required
+      placeholder="Create a course about the history of coffee.">
+    <button id="go" type="submit">Create course</button>
+  </form>
+  <main>
+    <section id="progress" aria-live="polite"></section>
+    <section id="course"></section>
+    <details id="markdown-box" hidden>
+      <summary>Course as markdown</summary>
+      <pre id="markdown"></pre>
+    </details>
+    <p id="error" role="alert" hidden></p>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

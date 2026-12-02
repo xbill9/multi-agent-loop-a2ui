@@ -1,0 +1,19 @@
+{
+  "name": "course-creator-a2ui",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@a2ui/lit": "^0.17.0",
+    "@a2ui/markdown-it": "^0.2.5",
+    "@a2ui/web_core": "^0.17.0",
+    "lit": "^3.3.3"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}

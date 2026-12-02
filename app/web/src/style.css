@@ -1,0 +1,12 @@
+:root { font-family: system-ui, sans-serif; color: #1f2937; background: #fafafa; }
+body { max-width: 880px; margin: 0 auto; padding: 24px; }
+header h1 { margin: 0 0 4px; font-size: 28px; }
+.sub { margin: 0 0 20px; color: #6b7280; }
+form { display: flex; gap: 8px; margin-bottom: 20px; }
+#topic { flex: 1; padding: 10px 12px; font-size: 16px; border: 1px solid #d1d5db; border-radius: 8px; }
+#go { padding: 10px 16px; font-size: 16px; border: 0; border-radius: 8px; background: #1a73e8; color: #fff; cursor: pointer; }
+#go:disabled { background: #9ca3af; cursor: default; }
+#progress, #course { margin-bottom: 20px; }
+#progress:empty, #course:empty { display: none; }
+#error { color: #b91c1c; }
+pre { white-space: pre-wrap; background: #f3f4f6; padding: 12px; border-radius: 8px; }
