@@ -150,9 +150,11 @@ async def chat_stream(request: ChatRequest) -> StreamingResponse:
                     for m in (a2ui_from_part(p) for p in parts if not p.get("thought"))
                     if m is not None
                 ]
-                # Keep the last event that carried the surface, so a repeat
-                # never sends createSurface twice.
-                if found:
+                # Keep the last event that carried the whole surface, so a
+                # repeat never sends createSurface twice. A createSurface that
+                # arrived without its components would render an empty course,
+                # so it is skipped and the page falls back to the markdown.
+                if any("updateComponents" in m for m in found):
                     course = found
         if course:
             try:
